@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Favor Wallet</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="phone">
+
+  <!-- Demo label -->
+  <div class="demo-label">
+    DEMO WALLET • NO REAL MONEY
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+
+    <div class="user-area">
+
+      <div class="profile-image">
+        F
+      </div>
+
+      <div>
+        <p>Hi,</p>
+        <h2>FAVOR</h2>
+      </div>
+
+    </div>
+
+    <div class="header-icons">
+
+      <button onclick="showToast('Customer support opened')">
+        🎧
+      </button>
+
+      <button class="notification" onclick="showToast('No new notifications')">
+        ♧
+        <span>99+</span>
+      </button>
+
+    </div>
+
+  </header>
+
+
+  <!-- BALANCE -->
+  <section class="balance-section">
+
+    <div class="balance-top">
+
+      <div>
+        <small>Total Balance</small>
+
+        <div class="balance-row">
+          <h1 id="balance">
+            ₦500,000,000,000.00
+          </h1>
+
+          <button onclick="toggleBalance()" id="eye">
+            👁
+          </button>
+        </div>
+
+      </div>
+
+      <button
+        class="add-money"
+        onclick="openMoneyModal('deposit')">
+        Add Money
+      </button>
+
+    </div>
+
+    <div class="balance-bottom">
+
+      <span>
+        🪙 Yesterday's Earnings:
+        <b>+₦0.01</b>
+      </span>
+
+      <button onclick="showToast('Earnings details opened')">
+        ›
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- QUICK SERVICES -->
+  <section class="quick-services">
+
+    <button onclick="openMoneyModal('transfer')">
+      <div class="quick-icon bank">🏦</div>
+      <p>To Bank</p>
+      <small>0 Fee</small>
+    </button>
+
+    <button onclick="openMoneyModal('transfer')">
+      <div class="quick-icon">👤</div>
+      <p>To PalmPay</p>
+    </button>
+
+    <button onclick="showToast('Savings opened')">
+      <div class="quick-icon">🐷</div>
+      <p>Savings</p>
+    </button>
+
+    <button onclick="showToast('Cards opened')">
+      <div class="quick-icon">▰</div>
+      <p>Cards</p>
+    </button>
+
+  </section>
+
+
+  <!-- CASHBOX -->
+  <section class="cashbox">
+
+    <div>
+      <h3>CashBox</h3>
+      <p>₦0.01 Interest Payout</p>
+    </div>
+
+    <span>
+      Yesterday 6:35 AM
+    </span>
+
+  </section>
+
+
+  <!-- SERVICES -->
+  <section class="service-panel">
+
+    <div class="service-grid">
+
+      <button onclick="showToast('Airtime service opened')">
+        <div class="service-icon blue">☎</div>
+        <p>Airtime</p>
+        <small>Promo</small>
+      </button>
+
+      <button onclick="showToast('Data service opened')">
+        <div class="service-icon green">↕</div>
+        <p>Data</p>
+      </button>
+
+      <button onclick="showToast('TV service opened')">
+        <div class="service-icon blue">TV</div>
+        <p>TV</p>
+      </button>
+
+      <button onclick="showToast('Electricity opened')">
+        <div class="service-icon green">ϟ</div>
+        <p>Electricity</p>
+      </button>
+
+      <button onclick="showToast('Refer & Earn opened')">
+        <div class="service-icon purple">₦</div>
+        <p>Refer & Earn</p>
+      </button>
+
+      <button onclick="showToast('Insurance opened')">
+        <div class="service-icon blue">◈</div>
+        <p>Insurance</p>
+      </button>
+
+      <button onclick="showToast('CashBox opened')">
+        <div class="service-icon purple">₦</div>
+        <p>CashBox</p>
+      </button>
+
+      <button onclick="showToast('More services opened')">
+        <div class="service-icon purple">••</div>
+        <p>More</p>
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- PROMO -->
+  <section class="promo-card">
+
+    <div class="promo-circle">
+      ₦2500
+      <small>Each Share</small>
+    </div>
+
+    <div class="promo-text">
+      <h3>Earn Up to ₦2,500 Cash</h3>
+      <p>Invite More, Earn More</p>
+    </div>
+
+    <button onclick="showToast('Referral promotion opened')">
+      ›
+    </button>
+
+  </section>
+
+
+  <!-- WEALTH -->
+  <section class="wealth-section">
+
+    <div class="wealth-cards">
+
+      <div class="wealth-card">
+
+        <span class="hot">HOT</span>
+
+        <h3>Flexi Savings</h3>
+
+        <p>8-Day Fixed Savings</p>
+
+        <strong>25.00%</strong>
+
+        <small>Annual Yield</small>
+
+        <button onclick="showToast('Save Now opened')">
+          Save Now
+        </button>
+
+      </div>
+
+
+      <div class="wealth-card">
+
+        <h3>CashBox</h3>
+
+        <p>Your Available Balance,<br>
+        Earning for You Daily!</p>
+
+        <strong>20.00%</strong>
+
+        <small>Maximum Annual Yield</small>
+
+        <button onclick="showToast('CashBox opened')">
+          ₦1 to Start
+        </button>
+
+      </div>
+
+    </div>
+
+    <button
+      class="more-wealth"
+      onclick="showToast('More wealth products opened')">
+      More Wealth Product →
+    </button>
+
+  </section>
+
+
+  <!-- AIRTIME BANNER -->
+  <section class="airtime-banner">
+
+    <div>
+      <h2>Airtime Top-Up</h2>
+      <p>Recharge your phone instantly</p>
+    </div>
+
+    <div class="network-bubbles">
+      <span>G</span>
+      <span>M</span>
+      <span>A</span>
+    </div>
+
+  </section>
+
+
+  <!-- TRANSACTIONS -->
+  <section class="transactions">
+
+    <div class="section-title">
+      <h3>Recent Transactions</h3>
+
+      <button onclick="clearTransactions()">
+        Clear
+      </button>
+    </div>
+
+    <div id="transactionList">
+
+      <div class="transaction">
+
+        <div class="transaction-symbol income">
+          +
+        </div>
+
+        <div class="transaction-details">
+          <strong>Demo Wallet Funding</strong>
+          <small>Today • Demo</small>
+        </div>
+
+        <b class="green-text">
+          +₦500B
+        </b>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- BOTTOM NAVIGATION -->
+  <nav class="bottom-nav">
+
+    <button class="active">
+      <span>▰</span>
+      <small>Home</small>
+    </button>
+
+    <button onclick="showToast('Wealth opened')">
+      <span>▣</span>
+      <small>Wealth</small>
+    </button>
+
+    <button onclick="showToast('Rewards opened')">
+      <span>🎁</span>
+      <small>Reward</small>
+    </button>
+
+    <button onclick="openProfile()">
+      <span>◡</span>
+      <small>Me</small>
+    </button>
+
+  </nav>
+
+</div>
+
+
+<!-- MONEY MODAL -->
+<div class="modal" id="moneyModal">
+
+  <div class="modal-box">
+
+    <button class="close" onclick="closeMoneyModal()">×</button>
+
+    <h2 id="moneyTitle">Transfer</h2>
+
+    <p id="moneyDescription">
+      Demo transaction only.
+    </p>
+
+    <form id="moneyForm">
+
+      <div class="input-group" id="recipientBox">
+
+        <label>Recipient</label>
+
+        <input
+          id="recipient"
+          type="text"
+          placeholder="Recipient name"
+        >
+
+      </div>
+
+      <div class="input-group">
+
+        <label>Amount</label>
+
+        <div class="amount-input">
+
+          <span>₦</span>
+
+          <input
+            id="amount"
+            type="number"
+            min="1"
+            placeholder="0.00"
+            required
+          >
+
+        </div>
+
+      </div>
+
+      <button class="submit-btn">
+        Continue
+      </button>
+
+    </form>
+
+  </div>
+
+</div>
+
+
+<!-- PROFILE MODAL -->
+<div class="modal" id="profileModal">
+
+  <div class="modal-box profile-box">
+
+    <button class="close" onclick="closeProfile()">×</button>
+
+    <div class="profile-large">
+      F
+    </div>
+
+    <h2>Favor</h2>
+
+    <p>Account Owner</p>
+
+    <div class="profile-row">
+      <span>Name</span>
+      <strong>Favor</strong>
+    </div>
+
+    <div class="profile-row">
+      <span>Account</span>
+      <strong>Demo Wallet</strong>
+    </div>
+
+    <div class="profile-row">
+      <span>Currency</span>
+      <strong>NGN ₦</strong>
+    </div>
+
+  </div>
+
+</div>
+
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
